@@ -35,4 +35,4 @@ R² Score: 65.29%
 - house_price_prediction.ipynb
 
 ## Author
-Rohitha
+K.Rohitha
